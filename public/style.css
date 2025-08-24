@@ -1,0 +1,114 @@
+header {
+    background-color: #d5dee6;
+    border-radius: 8px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    background-color: #d5dee6;
+    border-radius: 50px;
+    padding: 10px 20px;
+    max-width: 1500px;
+    font-family: Arial, sans-serif;
+}
+
+.card img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-info h2 {
+    margin: 0;
+    font-size: 100px;
+    color: #333;
+}
+
+.card-info p {
+    margin: 2px 0 0;
+    font-size: 20px;
+    color: #555;
+}
+
+nav {
+    background-color: #dfe9f1;
+    border-end-end-radius: 8px;
+    border-bottom-left-radius: 8px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 14px 20px;
+    display: block;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+li,p {
+    font-family: Arial, sans-serif;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+article {
+    margin-top: 50px;
+    border-radius: 15px;
+
+}
+
+article#ls {
+    float: left;
+    margin-left: 20px;
+    padding: 10px;
+    background-color: #d5dee6;
+    width: 40%;
+}
+
+.contact-info {
+      background-color: #d5dee6;
+      padding: 10px;
+      width: 300px;
+      font-family: Arial, sans-serif;
+    }
+
+    .icons {
+      display: flex;
+      align-items: center; 
+      margin-top: 8px;
+    }
+
+    .icons img {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px; 
+    }
+
+    .icons p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+article#rs {
+    float: right;
+    margin-right: 50px;
+    padding: 10px;
+}
